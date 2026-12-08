@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Nursafitri Ramadhani - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="header">
+    <div>
+      <h1>Welcome to My Website</h1>
+      <p>Hello! My name is Nursafitri Ramadhani. I am learning web development.</p>
+    </div>
+    <div class="nav">
+      <a href="#">Home</a>
+      <a href="#about">About</a>
+      <a href="#hobbies">Hobbies</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="card" id="about">
+      <h2>About Me</h2>
+      <p>I'm a beginner web developer passionate about creating clean, simple, and elegant websites. Currently learning HTML, CSS, and JavaScript.</p>
+    </div>
+
+    <div class="card" id="hobbies">
+      <h2>My Hobbies</h2>
+      <div class="hobby-grid">
+        <div>🍳<br>Memasak</div>
+        <div>📖<br>Membaca</div>
+        <div>💻<br>Desain UI/UX</div>
+        <div>🎤<br>Menyanyi</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>My Interests</h2>
+      <ul>
+        <li>• Web Development</li>
+        <li>• UI/UX Design</li>
+        <li>• Music</li>
+        <li>• Cooking</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>My Favorite Website</h2>
+      <p>I love exploring design inspiration and tutorials on GitHub.</p>
+      <a href="https://github.com"><button>Visit My Favorite Website →</button></a>
+    </div>
+
+    <div class="card">
+      <h2>My Photo</h2>
+      <img src="https://placehold.co/200" alt="My profile photo">
+      <p>Photo Coming Soon</p>
+    </div>
+
+    <div class="card">
+      <h2>My Favorite Food</h2>
+      <ul>
+        <li>🍜 <b>Mie Ayam</b><br>Indonesian chicken noodle</li>
+        <li>🥟 <b>Dimsum</b><br>Steamed dumpling</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>My Favorite Singers</h2>
+      <ul>
+        <li>🎵 Olivia Rodrigo</li>
+        <li>🎵 James Arthur</li>
+        <li>🎵 SZA</li>
+        <li>🎵 Tyla</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="contact" id="contact">
+    <div>
+      <h2>Contact Me</h2>
+      <p>Let's get in touch!<br>Send me a message below.</p>
+    </div>
+    <div class="form">
+      <input type="text" id="nameInput" placeholder="Your name..."><br>
+      <input type="email" placeholder="Your email..."><br>
+      <input type="text" placeholder="Your message..."><br>
+      <p id="message"></p>
+    </div>
+    <button onclick="sayHello()">Submit</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
