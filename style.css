@@ -2,7 +2,7 @@ body { background: #fffaf5; font-family: Arial; margin: 0; color: #3e2a20; }
 .header { background: #6b4226; color: white; padding: 30px; display: flex; justify-content: space-between; align-items: center; }
 .header a { color: white; text-decoration: none; margin-left: 20px; font-weight: bold; }
 .container { display: flex; flex-direction: column; gap: 20px; align-items: center; padding: 20px; }
-.card { background: #d8fae; border-radius: 15px; padding: 20px; width: 90%; max-width: 500px; min-height: 80vh; display: flex; flex-direction: column; justify-content: center; }
+.card { background: #d8fae; border-radius: 15px; padding: 20px; width: 90%; max-width: 500px; display: flex; flex-direction: column; justify-content: center; }
 .card ul { list-style: none; padding: 0; }
 .hobby-grid { display: flex; flex-wrap: wrap; gap: 10px; text-align: center; }
 .hobby-grid div { background: #fffaf5; padding: 10px; border-radius: 50%; width: 70px; height: 70px; }
